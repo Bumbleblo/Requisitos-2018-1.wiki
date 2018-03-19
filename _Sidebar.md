@@ -1,4 +1,4 @@
-#### **PichPicture**
+#### **RichPicture**
 [[1.0|RichPicture-1.0]]
 
 #### **Argumentação**
